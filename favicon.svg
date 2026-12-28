@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 110 76">
+  <defs>
+    <linearGradient id="nickOrg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FF9624"/>
+      <stop offset="52%" stop-color="#FF6A00"/>
+      <stop offset="100%" stop-color="#E85000"/>
+    </linearGradient>
+    <linearGradient id="gloss" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.52"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <!-- Classic 2000s organic asymmetric orange paint-splatter silhouette (no text) -->
+  <path d="M52 17 C55 8, 64 7, 65 15 C66 21, 72 22, 79 14 C85 8, 95 14, 88 22 C82 28, 84 33, 95 31 C104 29, 106 41, 95 43 C86 45, 83 49, 91 56 C98 62, 88 71, 80 63 C74 57, 68 58, 67 66 C65 74, 54 74, 53 65 C52 57, 45 56, 39 63 C32 70, 21 63, 27 55 C32 49, 28 45, 17 47 C6 49, 4 36, 15 34 C25 32, 26 26, 18 20 C11 14, 21 6, 29 14 C35 20, 41 19, 44 12 C46 7, 51 9, 52 17 Z" fill="url(#nickOrg)"/>
+  <!-- Detached flying paint droplets -->
+  <ellipse cx="98" cy="18" rx="4.5" ry="3.2" transform="rotate(-24 98 18)" fill="#FF6F00"/>
+  <circle cx="102" cy="52" r="3.4" fill="#FF6A00"/>
+  <ellipse cx="12" cy="57" rx="4.2" ry="3" transform="rotate(28 12 57)" fill="#FF6A00"/>
+  <circle cx="11" cy="24" r="2.8" fill="#FF841A"/>
+  <ellipse cx="78" cy="70" rx="3.4" ry="2.2" fill="#FF6200"/>
+  <!-- Subtle 2000s Y2K candy gloss highlight -->
+  <path d="M34 25 C43 18, 66 18, 76 26 C64 25, 46 25, 34 29 Z" fill="url(#gloss)"/>
+</svg>

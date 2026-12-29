@@ -1,40 +1,36 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" class="night-mode">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>SPLATBOX — 2000s Morning Cartoon Hub (116 Full 22m Episodes Free)</title>
-  <meta name="description" content="Sunny 2000s Nickelodeon & Nesquik morning TV hub: live muted CatDog preview + 116 full 22-minute official episodes of Fairly OddParents, TMNT, Totally Spies!, Winx Club, Garfield & Friends, Code Lyoko & Avatar organized by Season & Episode." />
-  <meta name="theme-color" content="#FF6B00" />
+  <title>SPLATBOX — 23 Cartoon Shows &amp; 200 Episodes Free in Browser</title>
+  <meta name="description" content="Watch CatDog, SpongeBob, The Loud House, The Fairly OddParents, TMNT, Totally Spies!, Winx Club, Avatar, Oggy, Garfield, Sonic, Yu-Gi-Oh!, Inspector Gadget & Code Lyoko organized by Show, Season & Episode." />
+  <meta name="theme-color" content="#110B08" />
   <link rel="icon" type="image/svg+xml" href="favicon.svg" />
 
   <!-- Open Graph / X Card -->
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://splatbox.online/" />
-  <meta property="og:title" content="SPLATBOX — 116 Full 22-Minute 2000s Cartoon Episodes Free" />
-  <meta property="og:description" content="Live CatDog preview + Fairly OddParents, TMNT, Totally Spies!, Winx Club, Garfield, Code Lyoko & Avatar — real 22-minute episodes organized by Season & Episode." />
+  <meta property="og:title" content="SPLATBOX — 23 Classic &amp; Modern Cartoon Shows Free" />
+  <meta property="og:description" content="Live cartoon showcase + 23 shows &amp; 200 episodes: CatDog, SpongeBob, The Loud House, Fairly OddParents, TMNT, Totally Spies!, Winx Club, Avatar, Oggy &amp; more." />
   <meta property="og:image" content="https://splatbox.online/assets/og-splatbox.jpg" />
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="SPLATBOX — 2000s Morning Cartoon TV Free in Browser" />
-  <meta name="twitter:description" content="F*ck paying $25/mo to rewatch childhood cartoons. 116 full 22-minute episodes by Season & Episode. $0 forever." />
+  <meta name="twitter:title" content="SPLATBOX — 23 Cartoon Shows Free in Browser" />
+  <meta name="twitter:description" content="F*ck Netflix. 23 cartoon shows &amp; 200 episodes organized by Season &amp; Episode. $0 forever." />
   <meta name="twitter:image" content="https://splatbox.online/assets/og-splatbox.jpg" />
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css?v=6" />
+  <link rel="stylesheet" href="styles.css?v=16" />
 </head>
-<body>
-  <!-- ==================== FLOATING CARTOON ARCHIVE BACKDROP (DRIFTING VHS COVERS + 2000s ERA BADGES) ==================== -->
-  <div class="floating-vault" id="floatingVault" aria-hidden="true"></div>
-
-  <!-- ==================== SUNNY 2000s GLOSSY HEADER ==================== -->
+<body class="night-mode">
+  <!-- ==================== STICKY HEADER ==================== -->
   <header class="y2k-header">
     <div class="y2k-header-inner">
       <button class="brand-btn" id="brandBtn" type="button" aria-label="SPLATBOX Home">
-        <!-- Classic 2000s Nickelodeon Organic Asymmetric Orange Paint-Splat Silhouette (NO TEXT) -->
         <span class="classic-splat-logo" aria-hidden="true">
-          <svg viewBox="0 0 110 76" width="58" height="40">
+          <svg viewBox="0 0 110 76" width="54" height="38">
             <defs>
               <linearGradient id="hdrSplatGrad" x1="0" y1="0" x2="0" y2="1">
                 <stop offset="0%" stop-color="#FF9929"/>
@@ -57,22 +53,30 @@
         </span>
         <span class="brand-text">
           <strong>SPLATBOX</strong>
-          <small>2000s MORNING TV</small>
+          <small>CARTOON TV VAULT</small>
         </span>
       </button>
 
       <nav class="y2k-nav" role="tablist" aria-label="Main sections">
-        <button class="nav-pill is-active" data-view="episodes" role="tab" aria-selected="true" type="button">Shows &amp; Episodes</button>
+        <button class="nav-pill is-active" data-view="episodes" role="tab" aria-selected="true" type="button">All Shows</button>
         <button class="nav-pill" data-view="blocks" role="tab" aria-selected="false" type="button">Live TV Guide</button>
-        <button class="nav-pill" data-view="quiz" role="tab" aria-selected="false" type="button">2000s Quiz</button>
+        <button class="nav-pill" data-view="quiz" role="tab" aria-selected="false" type="button">Cartoon Quiz</button>
         <button class="nav-pill" data-view="vhs" role="tab" aria-selected="false" type="button">
-          Orange VHS <span class="vhs-badge" id="vhsCount">0</span>
+          Watchlist <span class="vhs-badge" id="vhsCount">0</span>
         </button>
       </nav>
 
       <div class="header-right">
-        <button class="mode-toggle-btn" id="themeToggleBtn" type="button" title="Switch Morning / Late Night TV mood" aria-label="Toggle theme">
-          <span id="themeIcon">☀️</span>
+        <div class="header-search-wrap" id="headerSearchWrap">
+          <svg class="search-ico" viewBox="0 0 20 20" width="15" height="15" aria-hidden="true">
+            <circle cx="8.8" cy="8.8" r="5.6" fill="none" stroke="currentColor" stroke-width="2"/>
+            <path d="M13.2 13.2L17.2 17.2" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+          </svg>
+          <input type="search" id="headerSearchInput" class="header-search-input" placeholder="Search shows &amp; episodes..." autocomplete="off" />
+          <div class="header-search-drop is-hidden" id="headerSearchDrop"></div>
+        </div>
+        <button class="mode-toggle-btn" id="themeToggleBtn" type="button" title="Switch Dark / Light Theme" aria-label="Toggle theme">
+          <span id="themeIcon" class="theme-icon-wrap"></span>
         </button>
         <button class="gloss-pass-btn" id="passBtn" type="button">
           <span class="pass-dot"></span>
@@ -83,37 +87,20 @@
   </header>
 
   <main class="page-wrap">
-    <!-- ==================== VIEW 1: SUNNY HERO LIVE CATDOG TV + SHOW -> SEASON -> EPISODE ==================== -->
+    <!-- ==================== VIEW 1: OPENSEA-STYLE HOMEPAGE + SHOW DETAIL PAGE ==================== -->
     <section class="view-pane is-active" data-pane="episodes">
-      <!-- 2000s Sunny Nesquik/Nick Glossy Hero Banner -->
-      <div class="hero-stage" id="heroStage">
-        <!-- Subtle sunny burst rays & rising hero bubbles -->
-        <div class="hero-sunburst" aria-hidden="true"></div>
-        <div class="hero-bubbles" aria-hidden="true">
-          <b style="left:6%;--s:14px;--t:7s;--del:0s"></b>
-          <b style="left:19%;--s:20px;--t:9s;--del:1.2s"></b>
-          <b style="left:38%;--s:12px;--t:6.5s;--del:2.5s"></b>
-          <b style="left:58%;--s:18px;--t:8.2s;--del:0.8s"></b>
-          <b style="left:79%;--s:16px;--t:7.4s;--del:1.9s"></b>
-          <b style="left:93%;--s:22px;--t:10s;--del:0.4s"></b>
-        </div>
 
-        <!-- Left: 2004 Glossy Tangerine/Cream TV Playing REAL MUTED CatDog Video! -->
-        <div class="hero-tv-unit">
-          <div class="hero-tv-bezel">
-            <div class="hero-tv-topbar">
-              <div class="tv-top-left">
-                <span class="tv-ch-badge" id="heroChTag">CH 01 · CATDOG LIVE</span>
-                <span class="tv-live-pill" id="heroSoundTag"><span class="live-pulse"></span>PLAYING · MUTED</span>
-              </div>
-              <span class="tv-year-tag" id="heroYearTag">EST. 1998</span>
-            </div>
+      <!-- SUB-VIEW A: OPENSEA-STYLE 2-COLUMN HOMEPAGE -->
+      <div id="showsHomeView" class="os-home-layout">
+        <!-- LEFT MAIN COLUMN: WIDE PANORAMIC CAROUSEL + ALL CARTOONS GRID -->
+        <div class="os-main-col">
+          <!-- OpenSea-Style Wide Panoramic Infinite Swipe Carousel (Preloaded Muted Loops — Zero Pause UI, Zero Black Flash!) -->
+          <div class="os-banner-wrap">
+            <div class="os-banner" id="osBanner">
+              <!-- Silky Horizontal Sliding Track (All Slides + Infinite Edge Clones) -->
+              <div class="os-carousel-track" id="osCarouselTrack"></div>
 
-            <div class="hero-screen" id="heroScreen">
-              <!-- Live Muted CatDog Video Embed (starts silently to entertain visitors immediately!) -->
-              <div class="hero-video-mount" id="heroVideoMount"></div>
-
-              <!-- Silky 2000s Glossy Slime Splash Overlay -->
+              <!-- Seamless Sealed Slime Overlay (zero top gap!) -->
               <div class="slime-splash-layer" id="heroSlimeLayer" aria-hidden="true">
                 <svg viewBox="0 0 1200 700" preserveAspectRatio="none">
                   <defs>
@@ -123,115 +110,161 @@
                       <stop offset="100%" stop-color="#48B800"/>
                     </linearGradient>
                   </defs>
-                  <path d="M0,0 L1200,0 L1200,470 C1140,470 1118,650 1045,650 C970,650 960,440 885,440 C810,440 800,680 715,680 C630,680 620,460 540,460 C460,460 445,668 365,668 C285,668 275,450 195,450 C115,450 100,635 35,635 C15,635 5,580 0,540 Z" fill="url(#gelSlime)"/>
-                  <circle cx="240" cy="175" r="34" fill="#FFFFFF" opacity="0.35"/>
-                  <circle cx="640" cy="230" r="46" fill="#FFFFFF" opacity="0.28"/>
-                  <circle cx="940" cy="160" r="28" fill="#FFFFFF" opacity="0.32"/>
+                  <path d="M0,0 L1200,0 L1200,490 C1140,490 1118,650 1045,650 C970,650 960,455 885,455 C810,455 800,680 715,680 C630,680 620,470 540,470 C460,470 445,668 365,668 C285,668 275,460 195,460 C115,460 100,635 35,635 C15,635 5,580 0,540 Z" fill="url(#gelSlime)"/>
+                  <circle cx="240" cy="190" r="34" fill="#FFFFFF" opacity="0.34"/>
+                  <circle cx="640" cy="240" r="44" fill="#FFFFFF" opacity="0.28"/>
+                  <circle cx="940" cy="175" r="28" fill="#FFFFFF" opacity="0.32"/>
                 </svg>
                 <div class="slime-splash-word">SLIMED!</div>
               </div>
+
+              <!-- Top status pill + Interactive Windows-Style Speaker Toggle + Slime & Watch -->
+              <div class="os-banner-top">
+                <div class="os-top-left">
+                  <span class="os-live-badge"><i class="live-pulse"></i><span id="osBannerCh">NICKTOONS · LIVE PREVIEW</span></span>
+                  <button class="os-sound-btn" id="heroSoundBtn" type="button" title="Unmute preview (40% volume · locks current show)" aria-label="Toggle preview sound">
+                    <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true">
+                      <path d="M3 9v6h4l5 5V4L7 9H3z" fill="currentColor"/>
+                      <path d="M16 9l5 6M21 9l-5 6" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round"/>
+                    </svg>
+                  </button>
+                </div>
+                <div class="os-top-actions">
+                  <button class="os-mini-pill os-slime-pill" id="heroSlimeBtn" type="button">Slime!</button>
+                  <button class="os-mini-pill" id="heroWatchBtn" type="button">▶ Watch S01E01</button>
+                </div>
+              </div>
+
+              <!-- Left / Right Carousel Arrows (Mathematically Dead-Center SVGs!) -->
+              <button class="os-arrow os-arrow-prev" id="osPrevBtn" type="button" aria-label="Previous show">
+                <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M15 6l-6 6 6 6" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </button>
+              <button class="os-arrow os-arrow-next" id="osNextBtn" type="button" aria-label="Next show">
+                <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M9 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </button>
             </div>
 
-            <!-- Tactile 2000s Glossy TV Hardware Bar -->
-            <div class="hero-tv-dock">
-              <div class="tv-dock-left">
-                <span class="tv-model-label">SPLAT-TV 2004</span>
-                <span class="tv-led-group"><i class="led-g"></i>ON AIR</span>
+            <!-- OpenSea-Style Animated Carousel Indicator Bars Underneath -->
+            <div class="os-dots" id="osDots" role="tablist" aria-label="Featured shows"></div>
+          </div>
+
+          <!-- ALL CARTOONS & SHOWS DIRECTORY (Replaces OpenSea "Packs" section!) -->
+          <section class="catalog-section" id="catalogSection">
+            <div class="catalog-header-row">
+              <div>
+                <h2 class="section-title">All Cartoons &amp; Shows</h2>
+                <span class="eyebrow">CLICK ANY SHOW TO CHOOSE SEASON &amp; EPISODE</span>
               </div>
-              <div class="tv-dock-actions">
-                <button class="dock-btn" id="heroMuteBtn" type="button">🔇 Unmute</button>
-                <button class="dock-btn dock-slime" id="heroSlimeBtn" type="button">Slime!</button>
-                <button class="dock-btn" id="heroCyclePreviewBtn" type="button">Next Preview ↻</button>
+
+              <div class="catalog-controls">
+                <div class="cat-pills" id="catPills">
+                  <button class="cat-pill is-active" data-cat="all" type="button">All <span id="catAllCount">23</span></button>
+                  <button class="cat-pill" data-cat="nickelodeon" type="button">Nickelodeon</button>
+                  <button class="cat-pill" data-cat="liveaction" type="button">Live-Action</button>
+                  <button class="cat-pill" data-cat="modern" type="button">Modern</button>
+                  <button class="cat-pill" data-cat="action" type="button">Action &amp; Anime</button>
+                  <button class="cat-pill" data-cat="comedy" type="button">Comedy</button>
+                </div>
+                <div class="catalog-search-wrap">
+                  <input type="search" id="showSearchInput" class="y2k-input" placeholder="Search cartoons..." autocomplete="off" />
+                </div>
               </div>
             </div>
-          </div>
+
+            <div class="all-shows-grid" id="allShowsGrid"></div>
+          </section>
         </div>
 
-        <!-- Right: Sunny 2000s Spec & Action Card -->
-        <aside class="hero-info-panel">
-          <div class="info-kicker-row">
-            <span class="kicker-chip" id="specNetPill">NICKTOONS LIVE PREVIEW</span>
-            <span class="kicker-chip kicker-slime">100% FULL 22m EPS</span>
-          </div>
-
-          <h1 class="hero-title" id="specTitle">CatDog</h1>
-          <p class="hero-desc" id="specDesc">
-            Now playing live (muted) on Channel 01 to set the 2000s morning mood — jump straight into 116 complete 22-minute episodes organized by Season &amp; Episode below.
-          </p>
-
-          <div class="spec-tiles">
-            <div class="spec-tile">
-              <span>ERA</span>
-              <strong id="specYear">1998</strong>
+        <!-- RIGHT COMPACT SIDEBAR (Exact OpenSea Screenshot 2 Compact Directory + Live Search!) -->
+        <aside class="os-sidebar" aria-label="Quick Cartoon Directory">
+          <div class="os-side-head">
+            <div class="os-side-tabs" id="sideTabs">
+              <button class="side-tab is-active" data-scat="all" type="button">All</button>
+              <button class="side-tab" data-scat="nickelodeon" type="button">Nick</button>
+              <button class="side-tab" data-scat="liveaction" type="button">Shows</button>
+              <button class="side-tab" data-scat="modern" type="button">Modern</button>
+              <button class="side-tab" data-scat="action" type="button">Action</button>
             </div>
-            <div class="spec-tile">
-              <span>FULL SEASONS</span>
-              <strong id="specSeasons">21 Seasons</strong>
-            </div>
-            <div class="spec-tile">
-              <span>VIBE</span>
-              <strong id="specGenre">90s / 00s Slapstick</strong>
-            </div>
-            <div class="spec-tile">
-              <span>EPISODES</span>
-              <strong id="specEpisodes">116 Full Eps</strong>
+            <div class="side-search-wrap">
+              <svg class="search-ico" viewBox="0 0 20 20" width="14" height="14" aria-hidden="true">
+                <circle cx="8.8" cy="8.8" r="5.6" fill="none" stroke="currentColor" stroke-width="2"/>
+                <path d="M13.2 13.2L17.2 17.2" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+              </svg>
+              <input type="search" id="sideSearchInput" class="side-search-input" placeholder="Search all shows..." autocomplete="off" />
             </div>
           </div>
-
-          <div class="hero-cta-stack">
-            <button class="gloss-cta-btn" id="heroWatchBtn" type="button">
-              <span class="cta-play-icon">▶</span>
-              <span id="heroWatchBtnText">WATCH FULL EPISODE</span>
-            </button>
-            <div class="hero-sub-links">
-              <button class="text-link-btn" id="scrollToCatalogBtn" type="button">Pick show, season &amp; episode ↓</button>
-              <button class="text-link-btn text-link-orange" id="specUnlockBtn" type="button">Unlock all 116 episodes</button>
-            </div>
+          <div class="os-side-cols">
+            <span>CARTOON</span>
+            <span>SEASONS</span>
+            <span>EPS</span>
           </div>
+          <div class="os-side-list" id="osSideList"></div>
         </aside>
       </div>
 
-      <!-- STEP 1: CHOOSE SHOW (7 FULL-22m CARTOON SERIES) -->
-      <section class="catalog-section" id="catalogSection">
-        <div class="section-head">
-          <div>
-            <span class="eyebrow">ZERO 3-HOUR COMPILATIONS · ZERO 5-MINUTE CLIPS</span>
-            <h2 class="section-title">Choose a Cartoon Series</h2>
+      <!-- SUB-VIEW B: DEDICATED SHOW DETAIL PAGE (SEASON & EPISODE PICKER) -->
+      <div id="showDetailView" class="is-hidden">
+        <div class="detail-nav-bar">
+          <button class="back-shows-btn" id="backToShowsBtn" type="button">← Back to All 23 Shows</button>
+          <div class="detail-quick-switch">
+            <label class="picker-field picker-inline">
+              <span>JUMP TO SHOW</span>
+              <select id="detailShowSelect" class="y2k-select" aria-label="Jump to show"></select>
+            </label>
           </div>
-          <span class="catalog-meta" id="showsSummary">7 Shows · 21 Seasons · 116 Complete 22m Episodes</span>
         </div>
-        <div class="shows-grid" id="showCardsStrip"></div>
-      </section>
 
-      <!-- STEP 2: SEASON & EPISODE BROWSER -->
-      <section class="episodes-shell" id="seasonBrowser">
-        <div class="episodes-head">
-          <div>
-            <span class="eyebrow eyebrow-orange" id="browserEyebrow">22-MINUTE FULL EPISODES</span>
-            <h2 class="section-title" id="browserTitle">The Fairly OddParents — Season 1</h2>
-          </div>
+        <div class="detail-hero-card" id="detailHeroCard">
+          <button class="detail-poster-btn" id="detailPosterPlayBtn" type="button" aria-label="Watch first episode">
+            <img id="detailPosterImg" src="" alt="" />
+            <span class="detail-poster-play">
+              <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path d="M8 5.5L19 12 8 18.5V5.5z" fill="currentColor"/></svg>
+            </span>
+          </button>
 
-          <div class="picker-bar">
-            <label class="picker-field">
-              <span>SHOW</span>
-              <select id="showSelect" class="y2k-select" aria-label="Select Show"></select>
-            </label>
-            <label class="picker-field">
-              <span>SEASON</span>
-              <select id="seasonSelect" class="y2k-select" aria-label="Select Season"></select>
-            </label>
-            <div class="picker-search">
-              <input type="search" id="epSearchInput" class="y2k-input" placeholder="Search episode title or S01E01..." autocomplete="off" />
+          <div class="detail-hero-info">
+            <div class="info-kicker-row">
+              <span class="kicker-chip" id="detailNetPill">NICKELODEON</span>
+              <span class="kicker-chip kicker-slime" id="detailCountsPill">4 SEASONS · 18 EPISODES</span>
+              <span class="kicker-chip" id="detailYearPill">2001</span>
+            </div>
+            <h1 class="detail-title" id="detailTitle">The Fairly OddParents</h1>
+            <p class="detail-desc" id="detailDesc"></p>
+            <div class="detail-hero-actions">
+              <button class="gloss-cta-btn detail-watch-btn" id="detailWatchFirstBtn" type="button">
+                <span>▶</span>
+                <span id="detailWatchFirstTxt">WATCH S01E01 NOW</span>
+              </button>
+              <button class="detail-fav-btn" id="detailFavBtn" type="button">
+                <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>
+                <span id="detailFavTxt">Add to Watchlist</span>
+              </button>
             </div>
           </div>
         </div>
 
-        <!-- Glossy Season Pill Tabs -->
-        <div class="season-tabs" id="seasonTabs" role="tablist" aria-label="Seasons"></div>
+        <section class="episodes-shell" id="seasonBrowser">
+          <div class="episodes-head">
+            <div>
+              <span class="eyebrow eyebrow-orange" id="browserEyebrow">CHOOSE SEASON &amp; EPISODE</span>
+              <h2 class="section-title" id="browserTitle">Season 1</h2>
+            </div>
 
-        <!-- Clean 22-Minute Episode Cards Grid -->
-        <div class="episode-grid" id="episodeGrid"></div>
-      </section>
+            <div class="picker-bar">
+              <label class="picker-field">
+                <span>SEASON</span>
+                <select id="seasonSelect" class="y2k-select" aria-label="Select Season"></select>
+              </label>
+              <div class="picker-search">
+                <input type="search" id="epSearchInput" class="y2k-input" placeholder="Search episode title or S01E01..." autocomplete="off" />
+              </div>
+            </div>
+          </div>
+
+          <div class="season-tabs" id="seasonTabs" role="tablist" aria-label="Seasons"></div>
+          <div class="episode-grid" id="episodeGrid"></div>
+        </section>
+      </div>
     </section>
 
     <!-- ==================== VIEW 2: 24/7 LIVE TV GUIDE ==================== -->
@@ -240,7 +273,7 @@
         <div>
           <span class="eyebrow">SYNCHRONIZED 24/7 SATURDAY MORNING BLOCKS</span>
           <h2 class="view-title">Live TV Guide</h2>
-          <p class="view-sub">Every channel runs on a synchronized live broadcast clock playing complete 22-minute episodes back-to-back. Click any channel to drop right in.</p>
+          <p class="view-sub">Every channel runs on a synchronized broadcast clock playing episodes back-to-back. Click any channel to drop right in.</p>
         </div>
         <div class="clock-pill">
           <span>ON-AIR CLOCK</span>
@@ -250,25 +283,25 @@
       <div class="blocks-grid" id="blocksGrid"></div>
     </section>
 
-    <!-- ==================== VIEW 3: 2000s MORNING QUIZ ==================== -->
+    <!-- ==================== VIEW 3: CARTOON QUIZ ==================== -->
     <section class="view-pane" data-pane="quiz">
       <div class="view-hero-card">
         <div>
-          <span class="eyebrow">6-QUESTION 2000s NOSTALGIA TEST</span>
-          <h2 class="view-title">Which 2000s Morning TV Kid Are You?</h2>
-          <p class="view-sub">Answer 6 quick cereal-bowl questions to unlock your 2000s cartoon persona, 3 full 22-minute episode picks, and an X share badge.</p>
+          <span class="eyebrow">6-QUESTION NOSTALGIA TEST</span>
+          <h2 class="view-title">Which Morning TV Cartoon Kid Are You?</h2>
+          <p class="view-sub">Answer 6 quick questions to unlock your cartoon archetype, 3 instant-play recommendations, and an X share badge.</p>
         </div>
       </div>
       <div class="quiz-card" id="quizBox"></div>
     </section>
 
-    <!-- ==================== VIEW 4: ORANGE VHS SHELF + PNG STUDIO ==================== -->
+    <!-- ==================== VIEW 4: WATCHLIST & TOP-4 CARD ==================== -->
     <section class="view-pane" data-pane="vhs">
       <div class="view-hero-card">
         <div>
-          <span class="eyebrow">COLLECTIBLE 2000s ORANGE VHS EDITION</span>
-          <h2 class="view-title">My Orange VHS Shelf</h2>
-          <p class="view-sub">Save your favorite 22-minute episodes and generate a collectible 1200×675 Orange VHS Starter Pack PNG to share on X.</p>
+          <span class="eyebrow">YOUR PERSONAL CARTOON WATCHLIST</span>
+          <h2 class="view-title">My Watchlist &amp; Top-4 Card</h2>
+          <p class="view-sub">Episodes you save with <strong>+ Save</strong> appear here — plus you can export a crisp HD Top-4 Cartoon Card PNG to share on X.</p>
         </div>
       </div>
 
@@ -277,33 +310,43 @@
       <div class="vhs-studio-card">
         <div class="vhs-studio-top">
           <div>
-            <span class="eyebrow eyebrow-orange">SHAREABLE TOP-4 ORANGE VHS PNG</span>
-            <h3 class="studio-heading">Your 2000s Childhood Starter Pack</h3>
+            <span class="eyebrow eyebrow-orange">HD SHAREABLE TOP-4 CARD</span>
+            <h3 class="studio-heading">Your Top-4 Cartoon Starter Pack</h3>
           </div>
           <div class="vhs-actions">
-            <input type="text" id="vhsLabelInput" class="y2k-input vhs-label-in" maxlength="34" value="TAPE STACK BY @0XSDY" aria-label="VHS Card Label" />
-            <button class="gloss-btn-sm gloss-slime" id="downloadVhsBtn" type="button">Download PNG</button>
+            <input type="text" id="vhsLabelInput" class="y2k-input vhs-label-in" maxlength="34" value="TOP 4 BY @0XSDY" aria-label="Card Label" />
+            <button class="gloss-btn-sm gloss-slime" id="downloadVhsBtn" type="button">Download HD PNG</button>
             <button class="gloss-btn-sm" id="shareVhsXBtn" type="button">Post to X ↗</button>
           </div>
         </div>
-        <canvas id="vhsCanvas" class="vhs-canvas" width="1200" height="675"></canvas>
+        <canvas id="vhsCanvas" class="vhs-canvas" width="1600" height="900"></canvas>
       </div>
 
       <div class="section-head" style="margin-top:30px">
-        <h3 class="section-title">Saved Full Episodes</h3>
+        <h3 class="section-title">Favorite Shows</h3>
+      </div>
+      <div class="all-shows-grid" id="favShowsGrid"></div>
+
+      <div class="section-head" style="margin-top:30px">
+        <h3 class="section-title">Saved Episodes</h3>
       </div>
       <div class="episode-grid" id="savedVhsGrid"></div>
     </section>
   </main>
 
-  <!-- ==================== FULL EPISODE THEATER MODAL (WITH INLINE SEASON & EPISODE PICKER) ==================== -->
+  <!-- ==================== FULL EPISODE THEATER MODAL (CENTERED SVG CONTROLS + CC OFF BY DEFAULT + 45% VOL!) ==================== -->
   <div class="theater-backdrop is-hidden" id="theaterModal" aria-hidden="true">
     <div class="theater-box">
       <div class="theater-top">
-        <div class="theater-title-row">
-          <span class="th-code-pill" id="thCode">S01E01</span>
-          <span class="th-show-pill" id="thShow">The Fairly OddParents</span>
-          <strong class="th-ep-name" id="thTitle">Abracatastrophe!</strong>
+        <div class="theater-head-row">
+          <div class="theater-title-row">
+            <span class="th-code-pill" id="thCode">S01E01</span>
+            <span class="th-show-pill" id="thShow">CatDog</span>
+            <strong class="th-ep-name" id="thTitle">CatDog Finds Their Parents</strong>
+          </div>
+          <button class="circle-close" id="thCloseBtn" type="button" aria-label="Close player">
+            <svg viewBox="0 0 20 20" width="15" height="15" aria-hidden="true"><path d="M5 5l10 10M15 5L5 15" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>
+          </button>
         </div>
 
         <div class="theater-controls">
@@ -312,23 +355,44 @@
           <button class="gloss-btn-sm" id="thPrevBtn" type="button">← Prev</button>
           <button class="gloss-btn-sm" id="thNextBtn" type="button">Next →</button>
           <button class="gloss-btn-sm gloss-slime" id="thSlimeBtn" type="button">Slime!</button>
-          <button class="gloss-btn-sm" id="thVhsBtn" type="button">+ VHS</button>
-          <button class="circle-close" id="thCloseBtn" type="button" aria-label="Close player">×</button>
+          <button class="gloss-btn-sm" id="thVhsBtn" type="button">+ Watchlist</button>
         </div>
       </div>
 
-      <div class="theater-stage">
+      <div class="theater-stage" id="theaterStage">
         <div class="yt-mount" id="thYtMount"></div>
+
+        <!-- Classic Bottom-Left Player Control Bar (Dead-Center SVG Icons + CC Toggle OFF by Default + 45% Vol!) -->
+        <div class="player-ctrl-bar" id="playerCtrlBar">
+          <input type="range" id="plSeek" class="pl-seek" min="0" max="1000" value="0" aria-label="Seek video" />
+          <div class="pl-row">
+            <div class="pl-left">
+              <button class="pl-btn" id="plPlayBtn" type="button" aria-label="Play or Pause"></button>
+              <button class="pl-btn" id="plMuteBtn" type="button" aria-label="Mute or Unmute"></button>
+              <input type="range" id="plVol" class="pl-vol" min="0" max="100" value="45" aria-label="Volume" />
+              <span class="pl-time" id="plTime">0:00 / 0:00</span>
+            </div>
+            <div class="pl-right">
+              <button class="pl-btn pl-btn-txt pl-cc-btn" id="plCcBtn" type="button" title="Toggle Subtitles (Off by default)">CC</button>
+              <button class="pl-btn pl-btn-txt" id="plSpeedBtn" type="button" title="Playback speed">1×</button>
+              <button class="pl-btn" id="plFsBtn" type="button" title="Fullscreen" aria-label="Fullscreen">
+                <svg viewBox="0 0 20 20" width="15" height="15" aria-hidden="true"><path d="M3 7V3h4M13 3h4v4M17 13v4h-4M7 17H3v-4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Seamless Sealed Slime Overlay (zero top gap!) -->
         <div class="slime-splash-layer" id="thSlimeLayer" aria-hidden="true">
           <svg viewBox="0 0 1200 700" preserveAspectRatio="none">
-            <path d="M0,0 L1200,0 L1200,470 C1140,470 1118,650 1045,650 C970,650 960,440 885,440 C810,440 800,680 715,680 C630,680 620,460 540,460 C460,460 445,668 365,668 C285,668 275,450 195,450 C115,450 100,635 35,635 C15,635 5,580 0,540 Z" fill="#65E000"/>
+            <path d="M0,0 L1200,0 L1200,490 C1140,490 1118,650 1045,650 C970,650 960,455 885,455 C810,455 800,680 715,680 C630,680 620,470 540,470 C460,470 445,668 365,668 C285,668 275,460 195,460 C115,460 100,635 35,635 C15,635 5,580 0,540 Z" fill="#65E000"/>
           </svg>
           <div class="slime-splash-word">SLIMED!</div>
         </div>
       </div>
 
       <div class="theater-strip-bar">
-        <span class="eyebrow" id="thStripLabel">FULL EPISODES IN THIS SEASON</span>
+        <span class="eyebrow" id="thStripLabel">EPISODES IN THIS SEASON</span>
         <div class="theater-ep-strip" id="thEpStrip"></div>
       </div>
     </div>
@@ -337,11 +401,13 @@
   <!-- ==================== 2-STEP FREE PASS MODAL ==================== -->
   <div class="pass-backdrop is-hidden" id="passModal" aria-hidden="true">
     <div class="pass-card">
-      <button class="circle-close pass-x" id="passCloseBtn" type="button" aria-label="Close">×</button>
+      <button class="circle-close pass-x" id="passCloseBtn" type="button" aria-label="Close">
+        <svg viewBox="0 0 20 20" width="15" height="15" aria-hidden="true"><path d="M5 5l10 10M15 5L5 15" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>
+      </button>
       <span class="eyebrow eyebrow-orange" id="passStepLabel">STEP 1 OF 2 · $0 FOREVER</span>
-      <h2 class="pass-heading" id="passHeading">Unlock all 116 full 22-minute episodes</h2>
+      <h2 class="pass-heading" id="passHeading">Unlock all 23 shows &amp; 200 episodes</h2>
       <p class="pass-copy" id="passCopy">
-        Opening full episodes from every season play free immediately. Paste the link to the <strong id="passHandleTxt">@0xsdy</strong> X post you came from to unlock all 21 seasons for 24 hours.
+        Opening episodes from every show play free immediately. Paste the link to the <strong id="passHandleTxt">@0xsdy</strong> X post you came from to unlock every single season &amp; episode for 24 hours.
       </p>
 
       <div id="passStep1">
@@ -369,12 +435,13 @@
 
   <footer class="y2k-footer">
     <div class="y2k-footer-inner">
-      <div><strong>SPLATBOX</strong> · Unofficial 2000s morning cartoon hub · Streams 100% official verified full 22-minute YouTube episodes across Nickelodeon, Jetix &amp; 2000s studios.</div>
+      <div><strong>SPLATBOX</strong> · Unofficial cartoon fan hub · Streams 100% official verified Nickelodeon, Jetix, Cartoon Network &amp; classic studio YouTube episodes.</div>
       <div>$0 forever · Built by <a id="footerX" href="https://x.com/0xsdy" target="_blank" rel="noopener noreferrer">@0xsdy</a></div>
     </div>
   </footer>
 
-  <script src="catalog.js?v=6"></script>
-  <script src="app.js?v=7"></script>
+  <script src="https://www.youtube.com/iframe_api"></script>
+  <script src="catalog.js?v=16"></script>
+  <script src="app.js?v=16"></script>
 </body>
 </html>
